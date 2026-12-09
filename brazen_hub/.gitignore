@@ -1,0 +1,4 @@
+private-input/
+private-output/
+.env
+__pycache__/

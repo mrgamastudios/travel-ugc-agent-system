@@ -2,7 +2,6 @@ import json
 from datetime import date
 import streamlit as st
 from brazen_hub.integration import parse_csv, merchant_catalog, queue, export_approved, production_pack
-from brazen_hub.review import render
 
 def campaign_panel():
     st.header("Brazen — Campaign command centre")
@@ -36,7 +35,7 @@ def campaign_panel():
         st.download_button("Download production pack", json.dumps(pack, ensure_ascii=False, indent=2), "production-pack.json", "application/json")
         st.download_button("Shopify landing page HTML draft", pack["shopify_draft"]["body"], "landing-draft.html", "text/html")
         if st.button("Use selected campaign in script studio"):
-            st.session_state["content_idea"] = pack["headline"]
+            st.session_state["selected_campaign_headline"] = pack["headline"]
             st.success("Campaign selected. Open Script & Video.")
     else:
         st.warning("No campaigns have passed review. Correct the source CSV and upload again. No automatic approval.")

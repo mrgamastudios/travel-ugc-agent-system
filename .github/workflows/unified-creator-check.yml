@@ -1,0 +1,23 @@
+name: Unified Creator OS checks
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'brazen_hub/**'
+      - 'src/**'
+      - 'tests/**'
+      - 'app.py'
+      - '.github/workflows/unified-creator-check.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m compileall -q app.py brazen_hub src tests
+      - run: python -m unittest discover -s tests -v
+      - run: python brazen_hub/review.py --selftest

@@ -16,6 +16,8 @@ if section == "Campaign dashboard":
 else:
     st.caption("Local drafts • English + Português brasileiro • Nothing publishes automatically")
     brand = st.selectbox("Brand", ["LairtonUK", "Brazen London", "Lairton Gama", "A Manual of London", "Apiary Clubhouse", "Campus Is Yours"])
+    if "selected_campaign_headline" in st.session_state:
+        st.session_state["content_idea"] = st.session_state.pop("selected_campaign_headline")
     idea = st.text_area("Content idea", key="content_idea")
     if st.button("Generate bilingual draft", disabled=not idea.strip()):
         try:

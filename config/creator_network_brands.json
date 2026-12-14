@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "brands": [
+    {
+      "id": "lairtonuk",
+      "name": "LairtonUK",
+      "languages": [
+        "pt-BR",
+        "en-GB"
+      ],
+      "promise": "UK travel and useful everyday life",
+      "visual": {
+        "background": "#07162F",
+        "accent": "#C6A66B",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "free places",
+        "practical UK life",
+        "travel experiences"
+      ],
+      "revenue": "travel guides and approved affiliates",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    },
+    {
+      "id": "lairtongama",
+      "name": "LairtonGama",
+      "languages": [
+        "en-GB",
+        "pt-BR"
+      ],
+      "promise": "Personal documentary and UGC",
+      "visual": {
+        "background": "#232521",
+        "accent": "#EFE4C9",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "creator diaries",
+        "personal stories",
+        "aviation",
+        "UGC"
+      ],
+      "revenue": "UGC and sponsorship",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    },
+    {
+      "id": "mrgamastudios",
+      "name": "MRGAMA Studios",
+      "languages": [
+        "en-GB",
+        "pt-BR"
+      ],
+      "promise": "Creative production and creator education",
+      "visual": {
+        "background": "#101010",
+        "accent": "#E9B95E",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "before/after",
+        "sound design",
+        "editing",
+        "AI workflows"
+      ],
+      "revenue": "production services and digital assets",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    },
+    {
+      "id": "embrassy",
+      "name": "Embrassy Global",
+      "languages": [
+        "en-GB",
+        "pt-BR"
+      ],
+      "promise": "International mobility and administrative information",
+      "visual": {
+        "background": "#163457",
+        "accent": "#F4F6FA",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "official updates",
+        "document checklists",
+        "consular information"
+      ],
+      "revenue": "permitted administrative services and guides",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    },
+    {
+      "id": "sovereignway",
+      "name": "Sovereign Way",
+      "languages": [
+        "en-GB"
+      ],
+      "promise": "Faceless luxury architecture and travel",
+      "visual": {
+        "background": "#101214",
+        "accent": "#C6A66B",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "estate tours",
+        "architecture",
+        "interiors",
+        "luxury destinations"
+      ],
+      "revenue": "approved travel and media partnerships",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    },
+    {
+      "id": "neurodivergentplus",
+      "name": "Neurodivergent+",
+      "languages": [
+        "en-GB",
+        "pt-BR"
+      ],
+      "promise": "Neurodivergent-friendly lifestyle",
+      "visual": {
+        "background": "#161622",
+        "accent": "#E2FF76",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "routine resets",
+        "sensory essentials",
+        "lived experience"
+      ],
+      "revenue": "digital planners and verified products",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    },
+    {
+      "id": "manualoflondon",
+      "name": "Manual of London",
+      "languages": [
+        "en-US"
+      ],
+      "promise": "London for American visitors",
+      "visual": {
+        "background": "#14283E",
+        "accent": "#A32936",
+        "style": "Proposed fallback; use approved brand assets when available"
+      },
+      "series": [
+        "first visits",
+        "tourist mistakes",
+        "budget",
+        "culture shock"
+      ],
+      "revenue": "travel guides and approved travel affiliates",
+      "format": {
+        "width": 1080,
+        "height": 1920,
+        "duration_seconds": 30
+      },
+      "approval_required": true
+    }
+  ],
+  "policy": {
+    "publish_automatically": false,
+    "verify_claims": true,
+    "disclose_affiliates": true,
+    "ai_concepts_labelled": true,
+    "licensed_or_original_media_only": true,
+    "do_not_use_private_data": true,
+    "immigration_information_not_unregulated_advice": true
+  }
+}

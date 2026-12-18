@@ -1,0 +1,27 @@
+{
+  "release": {"version": "0.1.0-beta", "deadline": "2027-01-01", "currency": "GBP", "daily_cash_target": 160},
+  "agents": [
+    {"id":"release","name":"Release coordinator","role":"Prioritize one shared beta backlog, review daily gates, and report blockers."},
+    {"id":"revenue","name":"Revenue desk","role":"Prepare a daily £160 cash target plan; prioritize warm paid-service leads and record only confirmed receipts."},
+    {"id":"brand","name":"Brand and content","role":"Generate original assets, captions and language variants for approved brand definitions."},
+    {"id":"affiliate","name":"Affiliate verification","role":"Check joined programmes, market eligibility, up-to-date terms, disclosure and destination links."},
+    {"id":"commerce","name":"Commerce and fulfillment","role":"Verify availability, costs, fulfillment and refund information before any store status change."},
+    {"id":"engineering","name":"Engineering","role":"Build and test shared packages; use review branches, do not merge or deploy without approval."},
+    {"id":"qa","name":"Quality and approvals","role":"Check real links, rights, privacy, copy, safety, tracking and approval before release."}
+  ],
+  "tasks": [
+    {"id":"cash-review","agent":"revenue","title":"Check actual receipts and the £160 cash gap","due":"2026-12-18","priority":0,"status":"ready","external":false,"dependencies":[]},
+    {"id":"service-offer","agent":"revenue","title":"Prepare one fixed-scope £160 UGC/video package for warm prospects","due":"2026-12-18","priority":0,"status":"ready","external":false,"dependencies":[]},
+    {"id":"outreach-draft","agent":"revenue","title":"Draft direct outreach with honest scope, availability and payment terms","due":"2026-12-18","priority":0,"status":"ready","external":false,"dependencies":["service-offer"]},
+    {"id":"outreach-send","agent":"revenue","title":"Send individually reviewed outreach only to suitable leads","due":"2026-12-18","priority":0,"status":"blocked","external":true,"requires_verified_link":false,"dependencies":["outreach-draft"],"approval":null},
+    {"id":"affiliate-audit","agent":"affiliate","title":"Verify joined programmes, permitted channels, creative terms and links","due":"2026-12-19","priority":1,"status":"ready","external":false,"dependencies":[]},
+    {"id":"affiliate-posts","agent":"brand","title":"Draft three helpful affiliate posts with clear ad disclosure","due":"2026-12-19","priority":1,"status":"blocked","external":false,"dependencies":["affiliate-audit"]},
+    {"id":"affiliate-publish","agent":"qa","title":"Publish user-approved affiliate campaign using verified links only","due":"2026-12-20","priority":1,"status":"blocked","external":true,"requires_verified_link":true,"dependencies":["affiliate-posts"],"approval":null,"link_evidence":null},
+    {"id":"store-audit","agent":"commerce","title":"Check active catalogue, delivery and payment readiness; keep unverified goods in draft","due":"2026-12-19","priority":1,"status":"ready","external":false,"dependencies":[]},
+    {"id":"store-release","agent":"commerce","title":"Review one fulfillment-ready offer before publishing","due":"2026-12-21","priority":1,"status":"blocked","external":true,"requires_verified_link":true,"dependencies":["store-audit"],"approval":null,"link_evidence":null},
+    {"id":"registry","agent":"brand","title":"Review consolidated brand registry and preserve distinct channels and versions","due":"2026-12-20","priority":2,"status":"ready","external":false,"dependencies":[]},
+    {"id":"shared-beta","agent":"engineering","title":"Package a unified beta without replacing established applications","due":"2026-12-23","priority":2,"status":"blocked","external":false,"dependencies":["registry"]},
+    {"id":"qa-review","agent":"qa","title":"Verify build, content permissions and beta acceptance checklist","due":"2026-12-28","priority":2,"status":"blocked","external":false,"dependencies":["shared-beta"]},
+    {"id":"beta-release","agent":"release","title":"Review January 1 release candidate, request explicit go-live approval","due":"2027-01-01","priority":2,"status":"blocked","external":true,"requires_verified_link":false,"dependencies":["qa-review"],"approval":null}
+  ]
+}

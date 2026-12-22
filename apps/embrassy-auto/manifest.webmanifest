@@ -1,0 +1,10 @@
+{
+  "name": "Embrassy Auto · Tourer UK",
+  "short_name": "Tourer UK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f0",
+  "theme_color": "#10251e",
+  "description": "Local mobility planning prototype"
+}

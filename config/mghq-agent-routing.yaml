@@ -1,0 +1,44 @@
+version: 1
+orchestrator: MGHQ Central Router
+brands:
+  mrgama_studios:
+    allowed_work: [creative_production, creator_education, digital_assets, content_services]
+  embrassy_global:
+    allowed_work: [business_services, growth_operations, partnerships, mobility_information, local_living]
+  brazen:
+    allowed_work: [ecommerce, approved_products, storefront_content]
+    isolation: separate_store_and_brand
+channels:
+  - LairtonUK
+  - LairtonGama
+  - Manual of London
+  - Life in UK
+  - Roadside UK
+agents:
+  advertisers:
+    name: MGHQ 01 — Advertiser Growth
+    routes: [advertiser_leads, brand_campaigns, partner_recruitment]
+  creators:
+    name: MGHQ 02 — Creator Success
+    routes: [creator_onboarding, creator_matching, content_briefs, creator_reporting]
+  affiliate_partners:
+    name: MGHQ 03 — Affiliate Partner Revenue
+    routes: [programme_discovery, tracking_links, affiliate_content, commission_reporting]
+  agency:
+    name: MGHQ 04 — Agency Operations
+    routes: [client_intake, proposals, delivery_coordination, client_reporting]
+approval_required:
+  - external_messages
+  - publication
+  - contracts
+  - pricing_commitments
+  - spending
+  - paid_campaigns
+  - affiliate_application_or_terms_change
+  - refunds
+  - data_export
+  - permission_changes
+  - customer_data_deletion
+reporting:
+  cash_kpis: [qualified_enquiries, accepted_paid_work, cash_collected, fulfilled_work]
+  affiliate_kpis: [tracked_clicks, conversions, approved_commission, payouts]
